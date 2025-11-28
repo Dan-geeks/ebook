@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Books | Premium Ebook Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lumina Books</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#catalog">Catalog</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="btn-primary">Sign In</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Unlock Worlds Beyond Imagination</h1>
+            <p>Discover a curated collection of premium ebooks. From ancient myths to future realities, your next adventure awaits.</p>
+            <a href="#catalog" class="btn-primary large">Explore Collection</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <section id="catalog" class="catalog">
+        <div class="section-header">
+            <h2>Featured Releases</h2>
+            <p>Hand-picked stories for the discerning reader.</p>
+        </div>
+        
+        <div class="book-grid">
+            <!-- Fantasy Book -->
+            <div class="book-card">
+                <div class="book-cover">
+                    <img src="assets/fantasy_book_cover.png" alt="Dragon's Breath Book Cover">
+                    <div class="book-overlay">
+                        <button class="btn-secondary">Read Preview</button>
+                    </div>
+                </div>
+                <div class="book-info">
+                    <span class="genre">Fantasy</span>
+                    <h3>Dragon's Breath</h3>
+                    <p class="author">By Elara Vance</p>
+                    <div class="rating">★★★★★</div>
+                    <p class="price">$14.99</p>
+                </div>
+            </div>
+
+            <!-- Sci-Fi Book -->
+            <div class="book-card">
+                <div class="book-cover">
+                    <img src="assets/scifi_book_cover.png" alt="Neon Horizon Book Cover">
+                    <div class="book-overlay">
+                        <button class="btn-secondary">Read Preview</button>
+                    </div>
+                </div>
+                <div class="book-info">
+                    <span class="genre">Sci-Fi</span>
+                    <h3>Neon Horizon</h3>
+                    <p class="author">By Jax Karter</p>
+                    <div class="rating">★★★★☆</div>
+                    <p class="price">$12.99</p>
+                </div>
+            </div>
+
+            <!-- Mystery Book -->
+            <div class="book-card">
+                <div class="book-cover">
+                    <img src="assets/mystery_book_cover.png" alt="The Silent Echo Book Cover">
+                    <div class="book-overlay">
+                        <button class="btn-secondary">Read Preview</button>
+                    </div>
+                </div>
+                <div class="book-info">
+                    <span class="genre">Mystery</span>
+                    <h3>The Silent Echo</h3>
+                    <p class="author">By Victor Shade</p>
+                    <div class="rating">★★★★★</div>
+                    <p class="price">$11.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Lumina Books. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
